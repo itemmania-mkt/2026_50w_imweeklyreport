@@ -177,11 +177,11 @@
         </div>
       </div>
       <div class="alert-card up">
-        <div class="alert-icon">🔄</div>
+        <div class="alert-icon">🔍</div>
         <div>
-          <div class="alert-label">거래자(UV)</div>
-          <div class="alert-val">▲ 3.85%</div>
-          <div class="alert-desc">57,754 → 59,980<br>변동</div>
+          <div class="alert-label">GSC CTR</div>
+          <div class="alert-val">▲ 5.97%</div>
+          <div class="alert-desc">33.72% → 35.73%<br>GSC CTR 변동</div>
         </div>
       </div>
       <div class="alert-card down">
@@ -238,9 +238,9 @@
       </div>
       <div class="kpi-card up">
         <div class="kpi-label">GSC CTR</div>
-        <div class="kpi-value">35.34%</div>
-        <div class="kpi-sub">전주: 34.12%</div>
-        <span class="kpi-wow up">▲ 3.58%</span>
+        <div class="kpi-value">35.73%</div>
+        <div class="kpi-sub">전주: 33.72%</div>
+        <span class="kpi-wow up">▲ 5.97%</span>
       </div>
       <div class="kpi-card up">
         <div class="kpi-label">거래건수</div>
@@ -576,7 +576,7 @@
     </div>
   </div>
 </div>
-<div class="footer">2026년 50주차 아이템매니아 마케팅 코어 인덱스 &nbsp;|&nbsp; 기간: 2026.12.07 ~ 2026.12.13 &nbsp;|&nbsp; 생성일: 2026.12.15 &nbsp;|&nbsp; 2026-50w-1 기준 · Summary 3영역 &nbsp;|&nbsp; CONFIDENTIAL</div>
+<div class="footer">2026년 50주차 아이템매니아 마케팅 코어 인덱스 &nbsp;|&nbsp; 기간: 2026.12.07 ~ 2026.12.13 &nbsp;|&nbsp; 생성일: 2026.12.22 &nbsp;|&nbsp; 2026-50w-3 기준 · Summary 3영역 &nbsp;|&nbsp; CONFIDENTIAL</div>
 <script>
 Chart.defaults.font.family="'Pretendard',-apple-system,sans-serif";
 Chart.defaults.font.size=11;
@@ -595,14 +595,14 @@ new Chart(document.getElementById('trendChart'), {
 new Chart(document.getElementById('gscChart'), {
   type:'bar',
   data:{labels:["26년46주", "26년47주", "26년48주", "26년49주", "26년50주"],datasets:[
-    {label:'클릭수',data:[154761, 157448, 157977, 154702, 108820],backgroundColor:'rgba(0,86,179,.75)',borderRadius:4},
-    {label:'노출수',data:[450025, 450275, 443458, 458849, 307933],backgroundColor:'rgba(0,86,179,.2)',borderRadius:4}
+    {label:'클릭수',data:[154761, 157448, 157977, 154702, 159383],backgroundColor:'rgba(0,86,179,.75)',borderRadius:4},
+    {label:'노출수',data:[450025, 450275, 443458, 458849, 446102],backgroundColor:'rgba(0,86,179,.2)',borderRadius:4}
   ]},
   options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{position:'top',labels:{usePointStyle:true}}},scales:{x:{grid:{display:false}},y:{grid:{color:'rgba(0,0,0,.04)'}}}}
 });
 new Chart(document.getElementById('ctrChart'), {
   type:'line',
-  data:{labels:weeks,datasets:[{label:'GSC CTR(%)',data:[35.0, 36.09, 35.68, 38.5, 37.24, 36.88, 35.55, 34.39, 34.97, 35.62, 33.72, 35.34],borderColor:'#E74C3C',backgroundColor:'rgba(231,76,60,.08)',borderWidth:2.5,pointBackgroundColor:'#E74C3C',pointRadius:4,tension:.4,fill:true}]},
+  data:{labels:weeks,datasets:[{label:'GSC CTR(%)',data:[35.0, 36.09, 35.68, 38.5, 37.24, 36.88, 35.55, 34.39, 34.97, 35.62, 33.72, 35.73],borderColor:'#E74C3C',backgroundColor:'rgba(231,76,60,.08)',borderWidth:2.5,pointBackgroundColor:'#E74C3C',pointRadius:4,tension:.4,fill:true}]},
   options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{x:{grid:{color:'rgba(0,0,0,.04)'},ticks:{maxRotation:30}},y:{grid:{color:'rgba(0,0,0,.04)'},ticks:{callback:function(v){return v+'%';}}}}}
 });
 new Chart(document.getElementById('ageChart'), {
